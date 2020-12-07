@@ -1,4 +1,3 @@
-# Project Libraries
 A list of libraries installed and in user by the project.
 
 **Testing Libraries:**
