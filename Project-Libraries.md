@@ -1,4 +1,4 @@
-A list of libraries installed and in user by the project.
+A list of libraries used in the project.
 
 **Testing Libraries:**
 * @testing-library/react (https://testing-library.com/docs/react-testing-library/intro)
