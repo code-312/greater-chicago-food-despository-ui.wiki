@@ -1,4 +1,5 @@
 # **Pull Request Cheat-sheet**
+Thank you Ritesh!
 
 ## **Reviewing a PR:**
 
