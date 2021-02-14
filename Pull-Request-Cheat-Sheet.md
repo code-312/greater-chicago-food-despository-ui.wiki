@@ -35,7 +35,7 @@ To get PR change to run locally-
 
 > If you are running from your own fork, if you have set up the Code for Chicago repo as your remote upstream repo, use the following command:
 
-> **git fetch upstream pull/ID/head:<Your new branch name>** then **git checkout <Your new branch name (that you just created)>**
+> **git fetch upstream pull/ID/head:<(Your new branch name)>** then **git checkout <Your new branch name (that you just created)>**
 
 3. You can run and make changes as you want locally now
 
